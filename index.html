@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preston University Islamabad | Online Verification</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#" aria-label="Preston University Home">
+        <div class="logo">
+          <img src="https://preston.edu.pk/assets/images/logo.png" alt="Preston University Kohat logo">
+        </div>
+        <div class="brand-text">
+          <p class="brand-title">Preston University Kohat</p>
+          <p class="brand-subtitle">Knowledge • Integrity • Excellence</p>
+        </div>
+      </a>
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#faculties" class="nav-link">Faculties</a>
+        <a href="#admissions" class="nav-link">Admissions</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#verification" class="nav-link">Online Verification</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Student Record Verification Portal</h1>
+          <p>
+            Verify official student information by entering a valid roll number.
+            This portal is maintained by Preston University for secure and transparent verification.
+          </p>
+          <div class="hero-stats">
+            <article class="stat-card">
+              <h3>30+</h3>
+              <p>Academic Programs</p>
+            </article>
+            <article class="stat-card">
+              <h3>12,000+</h3>
+              <p>Active Students</p>
+            </article>
+            <article class="stat-card">
+              <h3>150+</h3>
+              <p>Research Faculty</p>
+            </article>
+          </div>
+          <figure class="hero-image">
+            <img src="https://preston.edu.pk/assets/images/campus-information/preston-university-campus-3.jpg" alt="Preston University Kohat campus building">
+          </figure>
+        </div>
+        <div class="hero-card">
+          <h2 id="verification">Online Verification</h2>
+          <form id="verificationForm" class="verification-form" novalidate>
+            <label for="rollNo">Enter Roll Number</label>
+            <div class="input-row">
+              <input
+                id="rollNo"
+                name="rollNo"
+                type="text"
+                placeholder="Example: 0123456"
+                required
+              >
+              <button type="submit">Verify</button>
+            </div>
+            <p class="hint">Use the exact roll number assigned by the university.</p>
+          </form>
+          <div id="result" class="result" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <h2>About Preston University</h2>
+          <p>
+            Preston University is committed to delivering quality education, industry-focused training,
+            and ethical leadership development through modern teaching methodologies.
+          </p>
+        </div>
+        <div class="card-grid card-grid-3">
+          <article class="info-card">
+            <h3>Our Mission</h3>
+            <p>Empower students with knowledge, skills, and values to excel in a global environment.</p>
+          </article>
+          <article class="info-card">
+            <h3>Our Vision</h3>
+            <p>Become a leading institution recognized for innovation, research, and social impact.</p>
+          </article>
+          <article class="info-card">
+            <h3>Core Values</h3>
+            <p>Integrity, academic excellence, inclusivity, and service to the community.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="faculties">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Faculties & Schools</h2>
+          <p>Explore diverse academic pathways designed to meet modern career demands.</p>
+        </div>
+        <div class="card-grid card-grid-4">
+          <article class="info-card compact">
+            <h3>Engineering</h3>
+            <p>Computer, Civil, Mechanical, and Electrical disciplines.</p>
+          </article>
+          <article class="info-card compact">
+            <h3>Business Studies</h3>
+            <p>BBA, MBA, entrepreneurship, and management sciences.</p>
+          </article>
+          <article class="info-card compact">
+            <h3>Health Sciences</h3>
+            <p>Public health, biotechnology, and applied medical sciences.</p>
+          </article>
+          <article class="info-card compact">
+            <h3>Humanities</h3>
+            <p>Social sciences, communication, and liberal arts programs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="admissions">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Admissions Information</h2>
+          <p>Simple admission process with transparent criteria and student support.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <h3>1. Application Submission</h3>
+            <p>Complete the application form and submit required academic documents.</p>
+          </article>
+          <article class="timeline-item">
+            <h3>2. Entrance Evaluation</h3>
+            <p>Eligible candidates are invited for assessment or interview depending on program.</p>
+          </article>
+          <article class="timeline-item">
+            <h3>3. Offer & Enrollment</h3>
+            <p>Selected applicants receive admission offer and enrollment instructions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Campus Life & Learning Spaces</h2>
+          <p>Explore the academic environment, modern classrooms, and collaborative learning culture at Preston University.</p>
+        </div>
+        <div class="image-grid">
+          <article class="image-card">
+            <img src="https://preston.edu.pk/assets/images/events/serat-conference-preston-university-2025.jpg" alt="Seerat Conference event at Preston University Islamabad">
+            <div class="image-caption">Seerah Conference</div>
+          </article>
+          <article class="image-card">
+            <img src="https://preston.edu.pk/assets/images/events/transforming-higher-education-with-artificial-intelligence-ai-tools-workshop-diploma-course.jpg" alt="AI workshop at Preston University Islamabad">
+            <div class="image-caption">Interactive sessions</div>
+          </article>
+          <article class="image-card">
+            <img src="https://preston.edu.pk/assets/images/events/independence-day-78th-celebration-preston-university-2025.jpg" alt="Independence Day celebration at Preston University Islamabad">
+            <div class="image-caption">Higher Achievement </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="certificates">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Accreditations & Certificates</h2>
+          <p>Preston University maintains high academic standards through recognized quality frameworks and certification benchmarks.</p>
+        </div>
+        <div class="certificate-grid">
+          <article class="certificate-card">
+            <img src="https://preston.edu.pk/assets/images/events/78th-pakistan-independence-day-celebration-2025-talent-and-patriotism.jpg" alt="Certificate distribution ceremony at Preston University Islamabad">
+            <h3>Institutional Accreditation</h3>
+            <p>Quality-assured academic governance and compliance with higher education standards.</p>
+          </article>
+          <article class="certificate-card">
+            <img src="https://preston.edu.pk/assets/images/news/chancellor-preston-university-with-prof-Dr-Niaz-Ahemd-Akhter-Chairman-HEC-islamabad.jpg" alt="Preston University leadership with HEC chairman">
+            <h3>International Quality Certification</h3>
+            <p>Continuous improvement in teaching, administration, and student experience.</p>
+          </article>
+          <article class="certificate-card">
+            <img src="https://preston.edu.pk/assets/images/events/fall-fest-2025-preston-university.webp" alt="Academic and co-curricular event at Preston University Islamabad">
+            <h3>Degree Verification Integrity</h3>
+            <p>Secure and transparent record verification supported by official university processes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Latest Notices</h2>
+          <p>Important updates and announcements for students and visitors.</p>
+        </div>
+        <div class="notice-board">
+          <article class="notice-item">
+            <p class="notice-date">15 April 2026</p>
+            <p>Spring semester mid-term examinations begin from 5 May 2026.</p>
+          </article>
+          <article class="notice-item">
+            <p class="notice-date">10 April 2026</p>
+            <p>Scholarship applications are now open for the 2026 intake.</p>
+          </article>
+          <article class="notice-item">
+            <p class="notice-date">02 April 2026</p>
+            <p>New student orientation schedule has been published by the admissions office.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Contact Information</h2>
+          <p>For admission and verification support, contact Preston University.</p>
+        </div>
+        <div class="contact-grid">
+          <article class="contact-card">
+            <h3>Admissions Office</h3>
+            <p>Email: admissions@pristonuniversity.edu</p>
+            <p>Phone: +1 (555) 203-1148</p>
+          </article>
+          <article class="contact-card">
+            <h3>Verification Cell</h3>
+            <p>Email: verification@pristonuniversity.edu</p>
+            <p>Phone: +1 (555) 203-1188</p>
+          </article>
+          <article class="contact-card">
+            <h3>Campus Address</h3>
+            <p>OTS Road, Near Eid Gah, Kohat, Khyber Pakhtunkhwa, Pakistan </p>
+            <p>(Postal Code: 26000)</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Preston University. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
